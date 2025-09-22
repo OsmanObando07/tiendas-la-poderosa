@@ -1,0 +1,76 @@
+/* Estilo general */
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header */
+header {
+    background-color: beige;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+header h1 {
+    color: #007cc2;
+}
+
+/* Navegación */
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    background-color: lightgray;
+    color: #000000;
+    padding: 10px 15px;
+    display: block;
+    border-radius: 5px;
+}
+
+/* Tablas */
+table {
+    margin: auto;
+    border-collapse: collapse;
+    width: 80%;
+}
+
+table th, table td {
+    padding: 10px;
+    border: 1px solid #000;
+}
+
+/* Imágenes */
+img {
+    margin: 20px 0;
+    border-radius: 8px;
+}
+header {
+    background-color: beige;
+    border-radius: 10px;
+    padding: 30px 0;
+    text-align: center;
+}
+
+.logo-container img {
+    width: 700px ;       /* Podés ajustar este tamaño */
+    height: auto;
+    display: block;
+    margin: 0 auto 30px;  /* Centrado + espacio abajo */
+}
+
+.logo-container h1 {
+    color: #007cc2;
+    font-size: 2em;
+    margin: 0;
+}
